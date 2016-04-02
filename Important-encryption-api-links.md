@@ -7,3 +7,5 @@ The api entry for the KeyPair generator, this is important because it takes a Se
 
 ## [SecureRandom](http://developer.android.com/reference/java/security/SecureRandom.html)
 The api entry for SecureRandom.
+
+## [Using Cryptography to store credentials](http://android-developers.blogspot.ca/2013/02/using-cryptography-to-store-credentials.html)
